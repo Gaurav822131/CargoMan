@@ -1,0 +1,16 @@
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\bin\Debug\net10.0\ReportService.Domain.deps.json
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\bin\Debug\net10.0\ReportService.Domain.dll
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\bin\Debug\net10.0\ReportService.Domain.pdb
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\bin\Debug\net10.0\Shared.Contracts.dll
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\bin\Debug\net10.0\Shared.Contracts.pdb
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.csproj.AssemblyReference.cache
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.AssemblyInfoInputs.cache
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.AssemblyInfo.cs
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportSe.2A20CD0C.Up2Date
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.dll
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\refint\ReportService.Domain.dll
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.pdb
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ref\ReportService.Domain.dll
+C:\Users\gaura\CargoMan\src\Services\ReportService\ReportService.Domain\obj\Debug\net10.0\ReportService.Domain.sourcelink.json

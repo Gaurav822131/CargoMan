@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "OyzuEp/9orE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gaura\\CargoMan\\src\\Services\\FleetService\\FleetService.Application\\FleetService.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gaura\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\gaura\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\gaura\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

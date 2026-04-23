@@ -1,0 +1,16 @@
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\bin\Debug\net10.0\Shared.Middleware.deps.json
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\bin\Debug\net10.0\Shared.Middleware.dll
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\bin\Debug\net10.0\Shared.Middleware.pdb
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\bin\Debug\net10.0\Shared.Common.dll
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\bin\Debug\net10.0\Shared.Common.pdb
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.csproj.AssemblyReference.cache
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.AssemblyInfoInputs.cache
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.AssemblyInfo.cs
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.csproj.CoreCompileInputs.cache
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.sourcelink.json
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.M.3CF03CCC.Up2Date
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.dll
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\refint\Shared.Middleware.dll
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\Shared.Middleware.pdb
+C:\Users\gaura\CargoMan\src\Shared\Shared.Middleware\obj\Debug\net10.0\ref\Shared.Middleware.dll

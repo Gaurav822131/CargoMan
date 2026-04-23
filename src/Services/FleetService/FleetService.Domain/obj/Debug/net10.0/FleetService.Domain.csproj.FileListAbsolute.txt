@@ -1,0 +1,16 @@
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\bin\Debug\net10.0\FleetService.Domain.deps.json
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\bin\Debug\net10.0\FleetService.Domain.dll
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\bin\Debug\net10.0\FleetService.Domain.pdb
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\bin\Debug\net10.0\Shared.Common.dll
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\bin\Debug\net10.0\Shared.Common.pdb
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.csproj.AssemblyReference.cache
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.AssemblyInfoInputs.cache
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.AssemblyInfo.cs
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.sourcelink.json
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetSer.5E8A519E.Up2Date
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.dll
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\refint\FleetService.Domain.dll
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\FleetService.Domain.pdb
+C:\Users\gaura\CargoMan\src\Services\FleetService\FleetService.Domain\obj\Debug\net10.0\ref\FleetService.Domain.dll

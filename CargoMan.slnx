@@ -1,0 +1,57 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/AuthService/">
+    <Project Path="src/Services/AuthService/AuthService.API/AuthService.API.csproj" />
+    <Project Path="src/Services/AuthService/AuthService.Application/AuthService.Application.csproj" />
+    <Project Path="src/Services/AuthService/AuthService.Domain/AuthService.Domain.csproj" />
+    <Project Path="src/Services/AuthService/AuthService.Infrastructure/AuthService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/BillingService/">
+    <Project Path="src/Services/BillingService/BillingService.API/BillingService.API.csproj" />
+    <Project Path="src/Services/BillingService/BillingService.Application/BillingService.Application.csproj" />
+    <Project Path="src/Services/BillingService/BillingService.Domain/BillingService.Domain.csproj" />
+    <Project Path="src/Services/BillingService/BillingService.Infrastructure/BillingService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/CustomerService/">
+    <Project Path="src/Services/CustomerService/CustomerService.API/CustomerService.API.csproj" />
+    <Project Path="src/Services/CustomerService/CustomerService.Application/CustomerService.Application.csproj" />
+    <Project Path="src/Services/CustomerService/CustomerService.Domain/CustomerService.Domain.csproj" />
+    <Project Path="src/Services/CustomerService/CustomerService.Infrastructure/CustomerService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/FleetService/">
+    <Project Path="src/Services/FleetService/FleetService.API/FleetService.API.csproj" />
+    <Project Path="src/Services/FleetService/FleetService.Application/FleetService.Application.csproj" />
+    <Project Path="src/Services/FleetService/FleetService.Domain/FleetService.Domain.csproj" />
+    <Project Path="src/Services/FleetService/FleetService.Infrastructure/FleetService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/NotificationService/">
+    <Project Path="src/Services/NotificationService/NotificationService.API/NotificationService.API.csproj" />
+    <Project Path="src/Services/NotificationService/NotificationService.Application/NotificationService.Application.csproj" />
+    <Project Path="src/Services/NotificationService/NotificationService.Domain/NotificationService.Domain.csproj" />
+    <Project Path="src/Services/NotificationService/NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/ReportService/">
+    <Project Path="src/Services/ReportService/ReportService.API/ReportService.API.csproj" />
+    <Project Path="src/Services/ReportService/ReportService.Application/ReportService.Application.csproj" />
+    <Project Path="src/Services/ReportService/ReportService.Domain/ReportService.Domain.csproj" />
+    <Project Path="src/Services/ReportService/ReportService.Infrastructure/ReportService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/ShipmentService/">
+    <Project Path="src/Services/ShipmentService/ShipmentService.API/ShipmentService.API.csproj" />
+    <Project Path="src/Services/ShipmentService/ShipmentService.Application/ShipmentService.Application.csproj" />
+    <Project Path="src/Services/ShipmentService/ShipmentService.Domain/ShipmentService.Domain.csproj" />
+    <Project Path="src/Services/ShipmentService/ShipmentService.Infrastructure/ShipmentService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/WarehouseService/">
+    <Project Path="src/Services/WarehouseService/WarehouseService.API/WarehouseService.API.csproj" />
+    <Project Path="src/Services/WarehouseService/WarehouseService.Application/WarehouseService.Application.csproj" />
+    <Project Path="src/Services/WarehouseService/WarehouseService.Domain/WarehouseService.Domain.csproj" />
+    <Project Path="src/Services/WarehouseService/WarehouseService.Infrastructure/WarehouseService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/Shared.Common/Shared.Common.csproj" />
+    <Project Path="src/Shared/Shared.Contracts/Shared.Contracts.csproj" />
+    <Project Path="src/Shared/Shared.Middleware/Shared.Middleware.csproj" />
+  </Folder>
+</Solution>

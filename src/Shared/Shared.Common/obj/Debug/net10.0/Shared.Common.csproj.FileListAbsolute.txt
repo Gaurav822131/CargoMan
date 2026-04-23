@@ -1,0 +1,12 @@
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\bin\Debug\net10.0\Shared.Common.deps.json
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\bin\Debug\net10.0\Shared.Common.dll
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\bin\Debug\net10.0\Shared.Common.pdb
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\Shared.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\Shared.Common.AssemblyInfoInputs.cache
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\Shared.Common.AssemblyInfo.cs
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\Shared.Common.csproj.CoreCompileInputs.cache
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\Shared.Common.sourcelink.json
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\Shared.Common.dll
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\refint\Shared.Common.dll
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\Shared.Common.pdb
+C:\Users\gaura\CargoMan\src\Shared\Shared.Common\obj\Debug\net10.0\ref\Shared.Common.dll
